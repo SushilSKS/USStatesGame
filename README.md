@@ -21,4 +21,4 @@ A Python game using Turtle and Pandas where you guess US states and see them plo
 - Missed states are saved in `states_to_learn.csv`
 
 ## Preview
-![Game Screenshot](US_State_Gameplay.png)
+![Game Screenshot](US_States_Gameplay.png)
